@@ -1,0 +1,27 @@
+# Environment & Rahasia (JANGAN PERNAH DI-COMMIT)
+.env
+.env.*
+!.env.example
+
+# Virtual Environment Python
+.venv/
+venv/
+env/
+ENV/
+
+# Bytecode & Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Artefak Editor / OS
+.vscode/
+.idea/
+pyrefly.toml
+.DS_Store
+Thumbs.db
+
+#File Tambahan El
+9-10 Framework dan Implementation 2.pdf
+Bab 9 Building_AI_Core_Logic.pdf
